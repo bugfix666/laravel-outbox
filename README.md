@@ -2,11 +2,11 @@
 
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/bugfix666/laravel-outbox.svg?style=flat-square)](https://packagist.org/packages/bugfix666/laravel-outbox)
 [![PHP Version](https://img.shields.io/packagist/php-v/bugfix666/laravel-outbox.svg?style=flat-square)](https://packagist.org/packages/bugfix666/laravel-outbox)
-[![Laravel Version](https://img.shields.io/badge/Laravel-12.x-red.svg?style=flat-square)](https://laravel.com)
+[![Laravel Version](https://img.shields.io/badge/Laravel-13.x-red.svg?style=flat-square)](https://laravel.com)
 [![License](https://img.shields.io/packagist/l/bugfix666/laravel-outbox.svg?style=flat-square)](https://packagist.org/packages/bugfix666/laravel-outbox)
 [![Run Tests](https://github.com/bugfix666/laravel-outbox/actions/workflows/tests.yml/badge.svg)](https://github.com/bugfix666/laravel-outbox/actions/workflows/tests.yml)
 
-**Transactional Outbox pattern implementation for Laravel 12+ and PHP 8.4+.**
+**Transactional Outbox pattern implementation for Laravel 13+ and PHP 8.4+.**
 
 The package stores outgoing messages in the same database transaction as your business changes, then publishes them asynchronously through a configurable publisher.
 
@@ -15,7 +15,7 @@ The package stores outgoing messages in the same database transaction as your bu
 ## Requirements
 
 - PHP 8.4+
-- Laravel 12+
+- Laravel 13+
 - A transactional database supported by Laravel
 - A cache store supporting atomic locks for the processor command (for example Redis or the database cache store)
 
